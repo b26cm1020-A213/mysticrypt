@@ -1,0 +1,7 @@
+MystiCrypt is a project focused on protecting personal information while using online services and AI tools.
+Nowadays, we often share text, prompts, and other information with different websites and applications without realizing that they may contain sensitive details like email addresses, phone numbers, names, or API keys.
+Our idea is to develop a simple tool that can identify such information and replace it with secure placeholders before sending it to external services. 
+Once the response comes back, the original information can be restored locally.
+We also plan to provide a simple web interface where users can see how the information is protected.
+Through this project, we want to make online communication safer and give users better control over their personal data.
+We hope to build something practical, easy to use, and useful for anyone who values privacy.
